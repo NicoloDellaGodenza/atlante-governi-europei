@@ -1,0 +1,52 @@
+name: Prove
+
+# A ogni modifica: ricalcolo dei risultati, prove nel browser, guasti simulati, coerenza dei dati.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pagina:
+    name: Risultati e pagina
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - name: Installa numpy, Playwright e Chromium
+        run: |
+          pip install numpy==2.5.3
+          npm ci
+          npx playwright install --with-deps chromium
+      # Questi due passi riscrivono prove/attesi: la pagina si confronta con valori appena ricalcolati.
+      - name: Ricalcola «Casa e giovani» dai file grezzi
+        run: python3 prove/indipendente/casa.py
+      - name: Ricalcola gli indici di potere del Consiglio UE
+        run: python3 prove/indipendente/consiglio.py
+      - name: Prove nel browser
+        run: npm test
+
+  dati:
+    name: Aggiornamento e dati
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Guasti simulati nell'aggiornamento
+        run: python3 prove/guasti_casa.py
+      - name: Coerenza dei dati pubblicati
+        run: python3 aggiorna/aggiorna.py . --verifica

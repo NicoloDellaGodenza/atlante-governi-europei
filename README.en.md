@@ -1,5 +1,7 @@
 # Atlas of European Governments
 
+[![Test status](https://github.com/NicoloDellaGodenza/atlante-governi-europei/actions/workflows/prove.yml/badge.svg?branch=main)](https://github.com/NicoloDellaGodenza/atlante-governi-europei/actions/workflows/prove.yml)
+
 Who governs, how money is spent and how well people live in 31 European countries: the EU-27, Norway, Switzerland, the United Kingdom and Iceland. The site is in Italian.
 
 **[Open the site](https://nicolodellagodenza.github.io/atlante-governi-europei/)** · [Version on Claude](https://claude.ai/artifact/SCuiNwarYdHXC8XVXFAs6g) · [Italiano](README.md)
@@ -39,6 +41,8 @@ The data are updated every Monday, both here and in the version on Claude: the d
 ## Tests
 
 The statistical results are computed twice: in JavaScript on the page and from scratch in Python, with separate code. Browser tests compare the two, then check texts, controls, contrast and screen widths from 320 to 1366 pixels, for a total of about 8,500 checks.
+
+GitHub repeats everything on each change, including the Monday update: it first redoes the calculations in Python, then compares the page with the values just obtained.
 
 ```bash
 npm install && npx playwright install chromium

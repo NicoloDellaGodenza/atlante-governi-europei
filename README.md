@@ -1,5 +1,7 @@
 # Atlante dei Governi Europei
 
+[![Esito delle prove](https://github.com/NicoloDellaGodenza/atlante-governi-europei/actions/workflows/prove.yml/badge.svg?branch=main)](https://github.com/NicoloDellaGodenza/atlante-governi-europei/actions/workflows/prove.yml)
+
 Chi governa, come si spende e quanto si vive bene in 31 paesi europei: UE-27, Norvegia, Svizzera, Regno Unito e Islanda.
 
 **[Apri il sito](https://nicolodellagodenza.github.io/atlante-governi-europei/)** · [Versione su Claude](https://claude.ai/artifact/SCuiNwarYdHXC8XVXFAs6g) · [English](README.en.md)
@@ -47,6 +49,8 @@ I dati si aggiornano ogni lunedì, qui e nella versione su Claude: la data è in
 
 I risultati statistici sono calcolati due volte: in JavaScript nella pagina e in Python da zero, con codice separato. Le prove nel browser confrontano i due risultati, poi controllano testi, comandi, contrasto e larghezze di schermo da 320 a 1366 pixel. In tutto sono circa 8.500 controlli.
 
+GitHub ripete tutto a ogni modifica, compreso l'aggiornamento del lunedì: prima rifà i calcoli in Python, poi confronta la pagina con i valori appena ottenuti.
+
 ```bash
 npm install && npx playwright install chromium
 npm test                                       # prove nel browser, circa un minuto
@@ -68,6 +72,7 @@ prove/browser/      prove con Playwright
 prove/indipendente/ ricalcolo in Python
 prove/grezzi/       risposte originali di Eurostat e OCSE usate dal ricalcolo
 font/  immagini/    caratteri e immagini
+.github/workflows/  prove automatiche a ogni modifica
 ```
 
 Per vederlo sul proprio computer:
