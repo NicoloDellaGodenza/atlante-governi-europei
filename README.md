@@ -41,7 +41,7 @@ Sono legami tra paesi, non cause. Nel grafico qui sopra, la disoccupazione giova
 - se una fonte non risponde, resta il dato già pubblicato;
 - i cambi di governo richiedono la conferma di due fonti indipendenti.
 
-La copia in questo repository è ferma alla data indicata in cima al sito. Fonti e condizioni d'uso sono in [FONTI.md](FONTI.md).
+I dati di questo repository sono aggiornati alla data indicata in cima al sito. Fonti e condizioni d'uso sono in [FONTI.md](FONTI.md).
 
 ## Prove
 

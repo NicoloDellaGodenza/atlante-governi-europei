@@ -34,7 +34,7 @@ These are associations between countries, not causes.
 
 [`aggiorna/aggiorna.py`](aggiorna/aggiorna.py) downloads data from Eurostat, the OECD, the ONS and Wikipedia, using only the Python standard library and `curl`. A new year is published only once almost every country has it. Anomalous jumps are reported instead of applied. If a source does not respond, the published value stays. Changes of government need two independent sources.
 
-The copy in this repository is frozen at the date shown at the top of the site. Sources and terms of use are listed in [FONTI.md](FONTI.md) (in Italian).
+The data in this repository are current as of the date shown at the top of the site. Sources and terms of use are listed in [FONTI.md](FONTI.md) (in Italian).
 
 ## Tests
 
