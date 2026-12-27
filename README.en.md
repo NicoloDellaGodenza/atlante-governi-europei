@@ -2,7 +2,7 @@
 
 Who governs, how money is spent and how well people live in 31 European countries: the EU-27, Norway, Switzerland, the United Kingdom and Iceland. The site is in Italian.
 
-**[Open the site](https://nicolodellagodenza.github.io/atlante-governi-europei/)** · [Version updated every Monday, on Claude](https://claude.ai/artifact/SCuiNwarYdHXC8XVXFAs6g) · [Italiano](README.md)
+**[Open the site](https://nicolodellagodenza.github.io/atlante-governi-europei/)** · [Version on Claude](https://claude.ai/artifact/SCuiNwarYdHXC8XVXFAs6g) · [Italiano](README.md)
 
 ![Map of European governments by political family, with the page on Italy](immagini/mappa.png)
 
@@ -34,7 +34,7 @@ These are associations between countries, not causes.
 
 [`aggiorna/aggiorna.py`](aggiorna/aggiorna.py) downloads data from Eurostat, the OECD, the ONS and Wikipedia, using only the Python standard library and `curl`. A new year is published only once almost every country has it. Anomalous jumps are reported instead of applied. If a source does not respond, the published value stays. Changes of government need two independent sources.
 
-The data in this repository are current as of the date shown at the top of the site. Sources and terms of use are listed in [FONTI.md](FONTI.md) (in Italian).
+The data are updated every Monday, both here and in the version on Claude: the date is shown at the top of the site. Sources and terms of use are listed in [FONTI.md](FONTI.md) (in Italian).
 
 ## Tests
 

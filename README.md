@@ -2,7 +2,7 @@
 
 Chi governa, come si spende e quanto si vive bene in 31 paesi europei: UE-27, Norvegia, Svizzera, Regno Unito e Islanda.
 
-**[Apri il sito](https://nicolodellagodenza.github.io/atlante-governi-europei/)** · [Versione aggiornata ogni lunedì, su Claude](https://claude.ai/artifact/SCuiNwarYdHXC8XVXFAs6g) · [English](README.en.md)
+**[Apri il sito](https://nicolodellagodenza.github.io/atlante-governi-europei/)** · [Versione su Claude](https://claude.ai/artifact/SCuiNwarYdHXC8XVXFAs6g) · [English](README.en.md)
 
 ![Mappa dei governi europei per famiglia politica, con la scheda dell'Italia](immagini/mappa.png)
 
@@ -41,7 +41,7 @@ Sono legami tra paesi, non cause. Nel grafico qui sopra, la disoccupazione giova
 - se una fonte non risponde, resta il dato già pubblicato;
 - i cambi di governo richiedono la conferma di due fonti indipendenti.
 
-I dati di questo repository sono aggiornati alla data indicata in cima al sito. Fonti e condizioni d'uso sono in [FONTI.md](FONTI.md).
+I dati si aggiornano ogni lunedì, qui e nella versione su Claude: la data è in cima al sito. Fonti e condizioni d'uso sono in [FONTI.md](FONTI.md).
 
 ## Prove
 
