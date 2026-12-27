@@ -62,6 +62,10 @@
  "novita": [
   {
    "d": "2026-12-27",
+   "t": "Aggiornati: sondaggi in un paese."
+  },
+  {
+   "d": "2026-12-27",
    "t": "Nuova vista «Casa e giovani»: affitti nelle 31 capitali sullo stipendio medio, prezzi reali delle case dal 2015, età di uscita da casa e che cosa c'entra. Sulla mappa ci sono sette indicatori in più."
   },
   {
@@ -95,10 +99,6 @@
   {
    "d": "2026-12-25",
    "t": "Aliquote allineate a Tax Foundation 2026: redditi in Finlandia, Croazia, Norvegia, Polonia e Svizzera; società in Germania e Islanda."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Regno Unito: tasse, spesa, debito e occupazione ora da OCSE, con definizioni confrontabili con Eurostat. Debito di Svizzera e Islanda da OCSE."
   }
  ]
 }
