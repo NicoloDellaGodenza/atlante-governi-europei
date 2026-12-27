@@ -1,0 +1,104 @@
+{
+ "aggiornato": "2026-12-27",
+ "periodi": {
+  "fisco": "2025",
+  "cuneo": "2025",
+  "aliquote": "2026",
+  "spesa": "2025",
+  "cofog": "2024",
+  "difesa": "2025",
+  "debitoTrim": "giugno 2026",
+  "occupazione": "2025",
+  "disoccupazione": "ottobre 2026",
+  "salarioMinimo": "2° sem. 2026",
+  "pil": "2026",
+  "popolazione": "1° gennaio 2026",
+  "vita": {
+   "ppa": "2025",
+   "med": "2025",
+   "net": "2025",
+   "hous": "2025",
+   "arope": "2025",
+   "unexp": "2025",
+   "meal": "2025",
+   "gini": "2025",
+   "sat": "2025",
+   "lex": "2024",
+   "cp01": "2025",
+   "ele": "1° sem. 2026"
+  },
+  "reg": {
+   "red": "2023",
+   "pil": "2024",
+   "pov": "2025",
+   "dis": "2025",
+   "vit": "2024"
+  },
+  "cong": {
+   "inf": "2026-11",
+   "pil": "2026-Q3",
+   "ren": "2026-11"
+  },
+  "casa": {
+   "eta": "2025",
+   "gen": "2025",
+   "prop": "2025",
+   "sov": "2025",
+   "ovc": "2025",
+   "neet": "2025",
+   "dis": "2025",
+   "tmp": "2025",
+   "laur": "2025",
+   "figlio": "2024",
+   "pay": "2022",
+   "aff": "2026",
+   "quota": "2025",
+   "hpr": "2025",
+   "pti": "2025",
+   "can": "2025",
+   "affp": "2025"
+  }
+ },
+ "novita": [
+  {
+   "d": "2026-12-27",
+   "t": "Nuova vista «Casa e giovani»: affitti nelle 31 capitali sullo stipendio medio, prezzi reali delle case dal 2015, età di uscita da casa e che cosa c'entra. Sulla mappa ci sono sette indicatori in più."
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Nuova vista «Consiglio UE»: simula un voto tra i 27 governi con le soglie ufficiali. Mostra chi è determinante, quali famiglie politiche bastano insieme e quanto potere di voto ha ogni paese."
+  },
+  {
+   "d": "2026-12-27",
+   "t": "I sondaggi non vengono più da PolitPro: ogni valore è ora la media delle singole rilevazioni elencate su Wikipedia negli ultimi 30 giorni, una per istituto. Aggiornati 30 paesi. Corretto il grafico italiano, dove mancava Fratelli d'Italia."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Nuova parte «Congiuntura» in Analisi e nelle schede: inflazione, PIL trimestrale, titoli a 10 anni e spread. Ogni scheda mostra l'andamento dei sondaggi dall'ultimo voto, in 27 paesi. I confronti si condividono con un link e la pagina si può stampare."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Lettura più comoda: testi più grandi e frasi più corte, sigle leggibili sulla mappa, apertura sui gruppi europei, scheda del paese senza scorrimento interno, sezioni del confronto da aprire e chiudere."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Nuova sezione «Analisi»: come cambiano consumi, PIL e prezzi dal 2015, mappa e divari di circa 260 regioni, confronto tra tenore di vita e voto con controlli statistici."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Nuova sezione «Confronto tra paesi»: consumi, redditi e stipendi a parità di potere d'acquisto, lo stesso carrello della spesa in 31 paesi, indice del tenore di vita con pesi regolabili e tabella scaricabile. Ogni scheda ha ora la parte «Tenore di vita»."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Età pensionabili ricontrollate su ETK e INPS: corretti Austria, Bulgaria, Cechia, Croazia, Finlandia, Romania e Slovacchia. In Italia dal 1° gennaio 2027 servono 67 anni e 1 mese."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Aliquote allineate a Tax Foundation 2026: redditi in Finlandia, Croazia, Norvegia, Polonia e Svizzera; società in Germania e Islanda."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Regno Unito: tasse, spesa, debito e occupazione ora da OCSE, con definizioni confrontabili con Eurostat. Debito di Svizzera e Islanda da OCSE."
+  }
+ ]
+}

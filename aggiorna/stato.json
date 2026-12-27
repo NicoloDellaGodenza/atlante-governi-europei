@@ -1,0 +1,1272 @@
+{
+ "paesi": {
+  "IT": {
+   "ultimo_voto": "2022-09-25",
+   "wikipedia": "President – Sergio Mattarella | Prime Minister – Giorgia Meloni",
+   "wiki": {
+    "p": "Opinion polling for the 2027 Italian general election",
+    "sez": "^Party vote",
+    "col": {
+     "FdI": "Fratelli d'Italia",
+     "PD": "Partito Democratico",
+     "M5S": "Movimento 5 Stelle",
+     "FI": "Forza Italia",
+     "FN": "Futuro Nazionale (Vannacci)",
+     "AVS": "Alleanza Verdi e Sinistra",
+     "Lega": "Lega",
+     "A": "Azione",
+     "IV": "Italia Viva"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-24",
+   "wikipedia_partiti": "Brothers of Italy, League, Forza Italia, Us Moderates, MAIE, DCR, UdC",
+   "wikipedia_elezioni": "25 Sep 2022 | 22 Dec 2027 | 24 Jan 2022 | Jan 2029 | Centre-right coalition"
+  },
+  "DE": {
+   "ultimo_voto": "2025-02-23",
+   "wikipedia": "President – Frank-Walter Steinmeier | Chancellor – Friedrich Merz",
+   "wiki": {
+    "p": "Opinion polling for the next German federal election",
+    "sez": "^Poll results > 20\\d\\d$",
+    "col": {
+     "Union": "CDU/CSU",
+     "AfD": "AfD",
+     "SPD": "SPD",
+     "Grüne": "Grüne",
+     "Linke": "Die Linke",
+     "BSW": "BSW",
+     "FDP": "FDP"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-21",
+   "wikipedia_partiti": "Union (CDU, CSU), Social Democratic Party",
+   "wikipedia_elezioni": "23 Feb 2025 | 25 Mar 2029 | 13 Feb 2022 | 30 Jan 2027 | CDU, SPD, CSU coalition"
+  },
+  "FR": {
+   "ultimo_voto": "2024-06-30",
+   "wikipedia": "President – Emmanuel Macron | Prime Minister – Sébastien Lecornu",
+   "wiki": {
+    "p": "Next French legislative election",
+    "sez": "^Opinion polls",
+    "nota": "Sono sondaggi sulle legislative: i più recenti riguardano solo le presidenziali.",
+    "col": {
+     "LFI": "Nuovo Fronte Popolare (LFI, PS, Ecologisti, PCF)",
+     "LE": "Nuovo Fronte Popolare (LFI, PS, Ecologisti, PCF)",
+     "PCF": "Nuovo Fronte Popolare (LFI, PS, Ecologisti, PCF)",
+     "PS": "Nuovo Fronte Popolare (LFI, PS, Ecologisti, PCF)",
+     "ENS": "Ensemble (Renaissance, MoDem, Horizons)",
+     "LR": "Les Républicains",
+     "UDR": "RN + UDR (Ciotti)",
+     "RN": "RN + UDR (Ciotti)",
+     "REC": "Reconquête"
+    },
+    "fermo": "2025-10-08"
+   },
+   "wikipedia_partiti": "Ensemble (RE, MoDem, HOR, UDI, PR, EC), LR, LC, AC",
+   "wikipedia_elezioni": "30 Jun 2024 | Jun 2029 | 10 Apr 2022 | 18 Apr 2027 | Ensemble, LR minority coalition",
+   "pre": "legislative, ",
+   "post": ": dato vecchio. Per le presidenziali vedi sotto",
+   "ignora": [
+    "DVD",
+    "DVG"
+   ],
+   "ultimo_sondaggio": "2025-10-08"
+  },
+  "ES": {
+   "ultimo_voto": "2026-11-29",
+   "wikipedia": "King – Felipe VI | Caretaker Prime Minister – Pedro Sánchez",
+   "wiki": {
+    "p": "Opinion polling for the next Spanish general election",
+    "sez": "Voting intention estimates",
+    "col": {
+     "People's Party (Spain)": "Partido Popular",
+     "Spanish Socialist Workers' Party": "PSOE",
+     "Vox (political party)": "Vox",
+     "Broad Front (Spain)": "Frente Amplio (ex Sumar)",
+     "Republican Left of Catalonia": "ERC",
+     "Adelante Andalucía (2021)": "Adelante Andalucía",
+     "EH Bildu": "EH Bildu",
+     "SALF": "Se Acabó La Fiesta",
+     "Together for Catalonia (2020)": "Junts per Catalunya",
+     "Galician Nationalist Bloc": "BNG",
+     "Basque Nationalist Party": "PNV"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-18",
+   "wikipedia_partiti": "PSOE, Sumar Més]]), ERC, EH Bildu, EAJ/PNV, Junts, BNG, CCa",
+   "wikipedia_elezioni": "29 Nov 2026 | 29 Dec 2030 | PSOE, Sumar minority coalition"
+  },
+  "PT": {
+   "ultimo_voto": "2025-05-18",
+   "wikipedia": "President – António José Seguro | Prime Minister – Luís Montenegro",
+   "wiki": {
+    "p": "Opinion polling for the next Portuguese legislative election",
+    "sez": "Nationwide polling > Polling",
+    "no": "cenario",
+    "col": {
+     "Democratic Alliance (Portugal, 2024)": "AD (PSD/CDS)",
+     "Socialist Party (Portugal)": "Partido Socialista",
+     "Chega (political party)": "Chega",
+     "Liberal Initiative (Portugal)": "Iniciativa Liberal",
+     "LIVRE": "Livre",
+     "Unitary Democratic Coalition": "CDU (PCP–PEV)",
+     "Left Bloc (Portugal)": "Bloco de Esquerda"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-18",
+   "wikipedia_partiti": "Democratic Alliance (Social Democratic Party, CDS – People's Party)",
+   "wikipedia_elezioni": "18 May 2025 | 14 Oct 2029 | 18 Jan 2026 | Jan 2031 | PSD, CDS–PP minority coalition"
+  },
+  "UK": {
+   "ultimo_voto": "2024-07-04",
+   "wikipedia": "King – Charles III | Prime Minister – Andy Burnham",
+   "wiki": {
+    "p": "Opinion polling for the next United Kingdom general election",
+    "sez": "^National poll results > 20\\d\\d$",
+    "col": {
+     "Lab": "Labour",
+     "Con": "Conservative",
+     "Ref": "Reform UK",
+     "LD": "Liberal Democrats",
+     "Grn": "Green Party",
+     "SNP": "SNP",
+     "RB": "Restore Britain"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-23",
+   "wikipedia_partiti": "Labour Party (incl. Labour Co-op)",
+   "wikipedia_elezioni": "4 Jul 2024 | 15 Aug 2029 | Labour"
+  },
+  "IE": {
+   "ultimo_voto": "2024-11-29",
+   "wikipedia": "President – Catherine Connolly | Taoiseach – Micheál Martin",
+   "wiki": {
+    "p": "Next Irish general election",
+    "sez": "^Opinion polls > Polls",
+    "col": {
+     "SF": "Sinn Féin",
+     "FF": "Fianna Fáil",
+     "FG": "Fine Gael",
+     "SD": "Social Democrats",
+     "Lab": "Labour",
+     "Aon": "Aontú",
+     "II": "Independent Ireland",
+     "GP": "Green Party"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-04",
+   "wikipedia_partiti": "Fianna Fáil, Fine Gael",
+   "wikipedia_elezioni": "29 Nov 2024 | Jan 2030 | 24 Oct 2025 | Oct 2032 | FF, FG, Independents coalition",
+   "nonril": [
+    "Indipendenti"
+   ]
+  },
+  "BE": {
+   "ultimo_voto": "2024-06-09",
+   "wikipedia": "King – Philippe | Caretaker Prime Minister – Bart De Wever",
+   "wikipedia_partiti": "N-VA, MR, LE, Vooruit, CD&V, LDD",
+   "wikipedia_elezioni": "9 Jun 2024 | 10 Jul 2029 | N-VA, MR, LE, Vooruit, CD&V coalition",
+   "regioni": {
+    "p": "Opinion polling for the 2029 Belgian elections",
+    "tab": {
+     "Fiandre": {
+      "sez": "Federal election > Flanders$",
+      "col": {
+       "N-VA": "N-VA",
+       "VB": "Vlaams Belang",
+       "Vooruit": "Vooruit",
+       "CD&V": "CD&V",
+       "Anders": "Anders (ex Open VLD)",
+       "PVDA": "PTB–PVDA",
+       "Groen": "Groen + Ecolo~Groen"
+      }
+     },
+     "Vallonia": {
+      "sez": "Federal election > Wallonia$",
+      "col": {
+       "MR": "MR",
+       "PS": "PS",
+       "LE": "Les Engagés",
+       "PTB": "PTB–PVDA",
+       "Eco": "Groen + Ecolo~Ecolo"
+      }
+     },
+     "Bruxelles": {
+      "sez": "Federal election > Brussels$",
+      "col": {
+       "MR": "MR",
+       "PS": "PS",
+       "PTB": "PTB–PVDA",
+       "Eco": "Groen + Ecolo~Ecolo",
+       "LE": "Les Engagés"
+      }
+     }
+    },
+    "coda": {
+     "Anders (ex Open VLD)": "; nuovo nome da gennaio 2026"
+    },
+    "v": {
+     "Fiandre": {
+      "N-VA": 22.2,
+      "Vlaams Belang": 30,
+      "Vooruit": 16.3,
+      "CD&V": 13,
+      "Anders (ex Open VLD)": 3.8,
+      "PTB–PVDA": 6.9,
+      "Groen + Ecolo~Groen": 6.6
+     },
+     "Vallonia": {
+      "MR": 21.6,
+      "PS": 28.1,
+      "Les Engagés": 14.8,
+      "PTB–PVDA": 24.5,
+      "Groen + Ecolo~Ecolo": 7.2
+     },
+     "Bruxelles": {
+      "MR": 16.6,
+      "PS": 15.9,
+      "PTB–PVDA": 24,
+      "Groen + Ecolo~Ecolo": 7.7,
+      "Les Engagés": 10.7
+     }
+    }
+   },
+   "ultimo_sondaggio": "2026-12-16"
+  },
+  "NL": {
+   "ultimo_voto": "2025-10-29",
+   "wikipedia": "King – Willem-Alexander | Prime Minister – Rob Jetten",
+   "wiki": {
+    "p": "Next Dutch general election",
+    "sez": "Vote share",
+    "col": {
+     "PRO": "PRO (GroenLinks–PvdA)",
+     "VVD": "VVD",
+     "PVV": "PVV",
+     "D66": "D66",
+     "CDA": "CDA",
+     "JA21": "JA21",
+     "FvD": "FvD",
+     "SP": "SP"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-16",
+   "wikipedia_partiti": "D66, CDA, VVD",
+   "wikipedia_elezioni": "29 Oct 2025 | 15 May 2030 | VVD, CDA, D66 minority coalition",
+   "ignora": [
+    "50Plus",
+    "CU",
+    "PvdD"
+   ]
+  },
+  "LU": {
+   "ultimo_voto": "2023-10-08",
+   "wikipedia": "Grand Duke – Guillaume V | Prime Minister – Luc Frieden",
+   "wiki": {
+    "p": "Next Luxembourg general election",
+    "sez": "Voting intention",
+    "col": {
+     "CSV": "CSV",
+     "LSAP": "LSAP",
+     "DP": "DP",
+     "ADR": "ADR",
+     "DG": "Déi Gréng",
+     "PPLU": "Piratepartei",
+     "DL": "Déi Lénk"
+    }
+   },
+   "ultimo_sondaggio": "2026-10-02",
+   "wikipedia_partiti": "Christian Social People's Party, Democratic Party",
+   "wikipedia_elezioni": "8 Oct 2023 | 8 Oct 2028 | CSV, DP coalition"
+  },
+  "AT": {
+   "ultimo_voto": "2024-09-29",
+   "wikipedia": "President – Alexander Van der Bellen | Chancellor – Christian Stocker",
+   "wiki": {
+    "p": "Next Austrian legislative election",
+    "sez": "^Opinion polls > Nationwide > 20\\d\\d$",
+    "col": {
+     "FPÖ": "FPÖ",
+     "ÖVP": "ÖVP",
+     "SPÖ": "SPÖ",
+     "Grüne": "Grüne",
+     "NEOS": "NEOS",
+     "KPÖ": "KPÖ"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-15",
+   "wikipedia_partiti": "Austrian People's Party, Social Democratic Party, NEOS",
+   "wikipedia_elezioni": "29 Sep 2024 | 24 Oct 2029 | 9 Oct 2022 | 17 Oct 2028 | ÖVP, SPÖ, NEOS coalition"
+  },
+  "CH": {
+   "ultimo_voto": "2023-10-22",
+   "wikipedia": "Federal Council",
+   "wiki": {
+    "p": "2027 Swiss federal election",
+    "sez": "Nationwide polling",
+    "col": {
+     "SVP/ UDC": "UDC/SVP",
+     "SP/ PS": "PS/SP",
+     "FDP/ PLR": "PLR/FDP",
+     "DM/ LC": "Alleanza del Centro",
+     "Grüne/ Verts": "Verdi",
+     "GLP/ PVL": "Verdi liberali (PVL/GLP)"
+    }
+   },
+   "ultimo_sondaggio": "2026-10-19",
+   "wikipedia_partiti": "Swiss People's Party, Social Democratic Party, FDP.The Liberals, The Centre",
+   "wikipedia_elezioni": "22 Oct 2023 | 24 Oct 2027 | 9 Dec 2026 | Dec 2027 | see Federal Council"
+  },
+  "NO": {
+   "ultimo_voto": "2025-09-08",
+   "wikipedia": "King – Haakon VIII | Prime Minister – Jonas Gahr Støre",
+   "wiki": {
+    "p": "2029 Norwegian parliamentary election",
+    "sez": "^Opinion polls > 20\\d\\d$",
+    "col": {
+     "Ap": "Arbeiderpartiet",
+     "FrP": "Fremskrittspartiet",
+     "H": "Høyre",
+     "SV": "Sosialistisk Venstreparti",
+     "Sp": "Senterpartiet",
+     "R": "Rødt",
+     "MDG": "MDG (Verdi)",
+     "KrF": "KrF"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-15",
+   "wikipedia_partiti": "Labour Party, Centre Party",
+   "wikipedia_elezioni": "8 Sep 2025 | Sep 2029 | A/Ap minority",
+   "ignora": [
+    "V"
+   ]
+  },
+  "IS": {
+   "ultimo_voto": "2024-11-30",
+   "wikipedia": "President – Halla Tómasdóttir | Prime Minister – Kristrún Frostadóttir",
+   "wiki": {
+    "p": "Next Icelandic parliamentary election",
+    "sez": "^Opinion polls",
+    "col": {
+     "S": "Samfylkingin",
+     "D": "Sjálfstæðisflokkurinn",
+     "M": "Miðflokkurinn",
+     "C": "Viðreisn",
+     "F": "Flokkur fólksins",
+     "B": "Framsóknarflokkurinn"
+    },
+    "fermo": "2026-06-30",
+    "nota": "L'elenco di Wikipedia si ferma al 30 giugno 2026: il valore di novembre è il sondaggio Gallup riportato dalla stampa islandese."
+   },
+   "ultimo_sondaggio": "2026-11-30",
+   "wikipedia_partiti": "Samfylkingin, Viðreisn, People's Party",
+   "wikipedia_elezioni": "30 Nov 2024 | 2 Dec 2028 | 1 Jun 2024 | Jun 2028 | S, F, C coalition",
+   "sondaggi_extra": [
+    {
+     "d": "2026-11-30",
+     "i": "Gallup",
+     "url": "https://heimildin.is/hyy2a/vidreisn-komin-nidur-i-niu-prosent/",
+     "v": {
+      "Samfylkingin": 28,
+      "Sjálfstæðisflokkurinn": 24.6,
+      "Miðflokkurinn": 17.1,
+      "Viðreisn": 9,
+      "Framsóknarflokkurinn": 6.6,
+      "Flokkur fólksins": 4.5
+     }
+    }
+   ],
+   "ignora": [
+    "J",
+    "P",
+    "V"
+   ]
+  },
+  "SE": {
+   "ultimo_voto": "2026-09-13",
+   "wikipedia": "King – Carl XVI Gustaf | Prime Minister – Ulf Kristersson",
+   "wiki": {
+    "p": "2030 Swedish general election",
+    "sez": "^Opinion polls > 20\\d\\d$",
+    "col": {
+     "S": "Socialdemokraterna",
+     "M": "Moderaterna",
+     "SD": "Sverigedemokraterna",
+     "V": "Vänsterpartiet",
+     "C": "Centerpartiet",
+     "KD": "Kristdemokraterna",
+     "MP": "Miljöpartiet",
+     "L": "Liberalerna"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-16",
+   "wikipedia_partiti": "Moderate Party, Centre Party, KD, Liberals",
+   "wikipedia_elezioni": "13 Sep 2026 | 8 Sep 2030 | M, KD, L minority coalition"
+  },
+  "DK": {
+   "ultimo_voto": "2026-03-24",
+   "wikipedia": "King – Frederik X | Prime Minister – Mette Frederiksen",
+   "wiki": {
+    "p": "Next Danish general election",
+    "sez": "Nationwide polls",
+    "col": {
+     "Social Democrats (Denmark)": "Socialdemokratiet",
+     "Green Left (Denmark)": "SF",
+     "Venstre (Denmark)": "Venstre",
+     "Liberal Alliance (Denmark)": "Liberal Alliance",
+     "Danish People's Party": "Dansk Folkeparti",
+     "Moderates (Denmark)": "Moderaterne",
+     "Conservative People's Party (Denmark)": "Konservative",
+     "Red–Green Alliance (Denmark)": "Enhedslisten",
+     "Denmark Democrats": "Danmarksdemokraterne",
+     "Danish Social Liberal Party": "Radikale Venstre"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-20",
+   "wikipedia_partiti": "Social Democrats, Venstre, Moderates, Union Party, Jf, IA, Naleraq",
+   "wikipedia_elezioni": "24 Mar 2026 | 23 Mar 2030 | A, F, M, B coalition"
+  },
+  "FI": {
+   "ultimo_voto": "2023-04-02",
+   "wikipedia": "President – Alexander Stubb | Prime Minister – Petteri Orpo",
+   "wiki": {
+    "p": "Opinion polling for the 2027 Finnish parliamentary election",
+    "sez": "Vote share > 20\\d\\d$",
+    "col": {
+     "SDP": "SDP",
+     "KOK": "Kokoomus",
+     "KESK": "Keskusta",
+     "PS": "Perussuomalaiset",
+     "VAS": "Vasemmistoliitto",
+     "VIHR": "Vihreät",
+     "SFP": "RKP/SFP",
+     "KD": "KD"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-12",
+   "wikipedia_partiti": "Kokoomus, Finns, Swedish People's Party, KD",
+   "wikipedia_elezioni": "2 Apr 2023 | 18 Apr 2027 | 28 Jan 2024 | Mar 2030 | Kok., PS, KD, SFP coalition"
+  },
+  "EE": {
+   "ultimo_voto": "2023-03-05",
+   "wikipedia": "President – Ülle Madise | Prime Minister – Kristen Michal",
+   "wiki": {
+    "p": "Opinion polling for the 2027 Estonian parliamentary election",
+    "sez": "^Polling results > 20\\d\\d$",
+    "col": {
+     "Kesk": "Keskerakond",
+     "SDE": "Sotsiaaldemokraatlik Erakond",
+     "Isamaa": "Isamaa",
+     "EKRE": "EKRE",
+     "Ref": "Reformierakond",
+     "Parem": "Parempoolsed",
+     "E200": "Eesti 200"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-08",
+   "wikipedia_partiti": "Reform Party, Estonia 200",
+   "wikipedia_elezioni": "5 Mar 2023 | 7 Mar 2027 | 2 Sep 2026 | Oct 2031 | Reform, E200 coalition"
+  },
+  "LV": {
+   "ultimo_voto": "2026-10-03",
+   "wikipedia": "President – Edgars Rinkēvičs | Prime Minister – Andris Kulbergs",
+   "wiki": {
+    "p": "Next Latvian parliamentary election",
+    "sez": "^Opinion polls > 20\\d\\d$",
+    "col": {
+     "AS": "Apvienotais saraksts",
+     "LPV": "Latvija pirmajā vietā",
+     "SV": "Suverēnā vara",
+     "NA": "Nacionālā apvienība",
+     "PRO": "Progresīvie",
+     "JV": "Jaunā Vienotība",
+     "ZZS": "ZZS (Verdi e Contadini)"
+    }
+   },
+   "ultimo_sondaggio": "2026-11-23",
+   "wikipedia_partiti": "United List, National Alliance",
+   "wikipedia_elezioni": "3 Oct 2026 | Oct 2030 | 31 May 2023 | May 2027 | Unity, ZZS, PRO coalition",
+   "ignora": [
+    "LA",
+    "MMN"
+   ]
+  },
+  "LT": {
+   "ultimo_voto": "2024-10-13",
+   "wikipedia": "President – Gitanas Nausėda | Prime Minister – Mindaugas Sinkevičius",
+   "wiki": {
+    "p": "2028 Lithuanian parliamentary election",
+    "sez": "^Opinion polls > 20\\d\\d$",
+    "col": {
+     "LSDP": "LSDP",
+     "TS– LKD": "TS–LKD (Unione della Patria)",
+     "NA": "Nemuno Aušra",
+     "LS": "Liberalų sąjūdis",
+     "DSVL": "Demokratai «Vardan Lietuvos»",
+     "LVŽS": "LVŽS",
+     "LLRA −KŠS": "LLRA–KŠS"
+    }
+   },
+   "ultimo_sondaggio": "2026-11-30",
+   "wikipedia_partiti": "LSDP, Dawn of Nemunas, DSVL",
+   "wikipedia_elezioni": "13 Oct 2024 | 8 Oct 2028 | 12 May 2024 | 13 May 2029 | LSDP, NA, DSVL coalition",
+   "ignora": [
+    "DP",
+    "LP",
+    "LRP",
+    "NS"
+   ]
+  },
+  "PL": {
+   "ultimo_voto": "2023-10-15",
+   "wikipedia": "President – Karol Nawrocki | Prime Minister – Donald Tusk",
+   "wiki": {
+    "p": "Opinion polling for the 2027 Polish parliamentary election",
+    "sez": "^Poll results > 20\\d\\d$",
+    "ns": "Don't know",
+    "nota": "Le quote sono ricalcolate senza gli indecisi. Finché erano uniti, Nowa Lewica comprende Razem e Konfederacja il partito di Braun. PSL e Polska 2050 compaiono da quando sono misurati separatamente.",
+    "col": {
+     "KO": "Koalicja Obywatelska",
+     "PiS": "PiS",
+     "Konfederacja": "Konfederacja WiN",
+     "KKP": "Konfederacja Korony Polskiej (Braun)",
+     "Lewica": "Nowa Lewica",
+     "R+": "Rozwój Plus (Morawiecki)",
+     "Razem": "Razem",
+     "PSL": "PSL",
+     "Polska 2050": "Polska 2050"
+    },
+    "capo": [
+     "Nowa Lewica",
+     "Konfederacja WiN"
+    ]
+   },
+   "ultimo_sondaggio": "2026-12-21",
+   "wikipedia_partiti": "KO (PO, .N, IPL, PZ, T!DPL, AU, Ip), TD (KP, PL2050, CdP, Ip), The Left (NL, UP, PPS, Ip)",
+   "wikipedia_elezioni": "15 Oct 2023 | 11 Nov 2027 | 18 May 2025 | May 2030 | KO, PL2050, PSL, NL coalition"
+  },
+  "CZ": {
+   "ultimo_voto": "2025-10-03",
+   "wikipedia": "President – Petr Pavel | Prime Minister – Andrej Babiš",
+   "wiki": {
+    "p": "Next Czech parliamentary election",
+    "sez": "^Opinion polls > Party polls",
+    "col": {
+     "ANO 2011": "ANO",
+     "Civic Democratic Party": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+     "KDU-ČSL": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+     "TOP 09": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+     "Mayors and Independents": "STAN (Sindaci e indipendenti)",
+     "Czech Pirate Party": "Piráti",
+     "Freedom and Direct Democracy": "SPD",
+     "Motorists for Themselves": "Motoristé sobě"
+    },
+    "somme": {
+     "SPOLU (ODS, KDU-ČSL, TOP 09)": {
+      "t": "coalizione sciolta nei sondaggi: somma di {}",
+      "col": {
+       "Civic Democratic Party": "ODS",
+       "KDU-ČSL": "KDU-ČSL",
+       "TOP 09": "TOP 09"
+      }
+     }
+    }
+   },
+   "ultimo_sondaggio": "2026-12-06",
+   "wikipedia_partiti": "ANO, SPD, AUTO",
+   "wikipedia_elezioni": "3 Oct 2025 | Oct 2029 | 13 Jan 2023 | Jan 2028 | ANO, SPD, AUTO coalition",
+   "nonril": [
+    "Stačilo!"
+   ]
+  },
+  "SK": {
+   "ultimo_voto": "2023-09-30",
+   "wikipedia": "President – Peter Pellegrini | Prime Minister – Robert Fico",
+   "wiki": {
+    "p": "Opinion polling for the 2027 Slovak parliamentary election",
+    "sez": "Voting intention estimates$",
+    "nota": "Progresívne Slovensko comprende i Democratici, suoi alleati di lista da novembre 2026.",
+    "col": {
+     "PS": "Progresívne Slovensko",
+     "Democrats": "Progresívne Slovensko",
+     "Smer": "Smer-SD",
+     "Republika": "Republika",
+     "Slovakia": "Slovensko (Matovič)",
+     "Hlas": "Hlas-SD",
+     "SaS": "SaS",
+     "KDH": "KDH",
+     "SNS": "SNS"
+    },
+    "capo": [
+     "Slovensko (Matovič)"
+    ]
+   },
+   "ultimo_sondaggio": "2026-12-18",
+   "wikipedia_partiti": "Smer, Hlas, Slovak National Party, NK/NEKA",
+   "wikipedia_elezioni": "30 Sep 2023 | 25 Sep 2027 | 23 Mar 2024 | Mar 2029 | Smer–SD, Hlas–SD, SNS coalition",
+   "ignora": [
+    "Alliance"
+   ]
+  },
+  "HU": {
+   "ultimo_voto": "2026-04-12",
+   "wikipedia": "President – András Baka | Prime Minister – Péter Magyar",
+   "wiki": {
+    "p": "Opinion polling for the 2030 Hungarian parliamentary election",
+    "sez": "^Polling > 20\\d\\d$",
+    "col": {
+     "Tisza Party": "Tisza",
+     "Fidesz–KDNP": "Fidesz–KDNP",
+     "MH": "Mi Hazánk"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-20",
+   "wikipedia_partiti": "Tisza Party",
+   "wikipedia_elezioni": "12 Apr 2026 | May 2030 | 11 Aug 2026 | Aug 2031 | Tisza",
+   "nonril": [
+    "DK (Coalizione democratica)",
+    "MKKP (Partito del cane a due code)"
+   ]
+  },
+  "SI": {
+   "ultimo_voto": "2026-03-22",
+   "wikipedia": "President – Nataša Pirc Musar | Prime Minister – Janez Janša",
+   "wiki": {
+    "p": "Opinion polling for the next Slovenian parliamentary election",
+    "sez": "^Poll results > 20\\d\\d$",
+    "col": {
+     "GS": "Gibanje Svoboda",
+     "SDS": "SDS",
+     "SA": "NSi–SLS–Fokus",
+     "DEM": "Demokrati",
+     "SD": "Socialni demokrati",
+     "L": "Levica–Vesna",
+     "RES": "Resni.ca"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-14",
+   "wikipedia_partiti": "Slovenian Democratic Party, New Slovenia, Democrats",
+   "wikipedia_elezioni": "22 Mar 2026 | 22 Mar 2030 | 23 Oct 2022 | Oct 2027 | GS, SD, Levica coalition"
+  },
+  "HR": {
+   "ultimo_voto": "2024-04-17",
+   "wikipedia": "President – Zoran Milanović | Prime Minister – Andrej Plenković",
+   "wiki": {
+    "p": "Opinion polling for the next Croatian parliamentary election",
+    "sez": "^Party standings",
+    "ns": "Undecided",
+    "nota": "Le quote sono ricalcolate senza gli indecisi.",
+    "col": {
+     "HDZ": "HDZ",
+     "SDP": "SDP (Rijeke pravde)",
+     "Možemo": "Možemo!",
+     "Most": "Most",
+     "DP": "Domovinski pokret"
+    },
+    "capo": [
+     "Domovinski pokret"
+    ]
+   },
+   "ultimo_sondaggio": "2026-12-23",
+   "wikipedia_partiti": "Croatian Democratic Union, DP, HSLS, HNS, N–HSU, HDS",
+   "wikipedia_elezioni": "17 Apr 2024 | 30 Apr 2028 | 29 Dec 2024 | Jan 2030 | HDZ, DP coalition"
+  },
+  "GR": {
+   "ultimo_voto": "2023-06-25",
+   "wikipedia": "President – Konstantinos Tasoulas | Prime Minister – Kyriakos Mitsotakis",
+   "wiki": {
+    "p": "Opinion polling for the 2027 Greek parliamentary election",
+    "sez": "^Voting intention estimates > Polling",
+    "col": {
+     "ND": "Nea Dimokratia",
+     "ELAS": "ELAS (partito di Tsipras)",
+     "PASOK": "PASOK",
+     "EL": "Elliniki Lysi",
+     "KKE": "KKE",
+     "PE": "Plefsi Eleftherias",
+     "SYRIZA": "SYRIZA"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-19",
+   "wikipedia_partiti": "New Democracy",
+   "wikipedia_elezioni": "25 Jun 2023 | 25 Jul 2027 | 25 Jan 2025 | Jan 2030 | ND",
+   "ignora": [
+    "ELPIDA",
+    "FL",
+    "M25",
+    "SE"
+   ]
+  },
+  "CY": {
+   "ultimo_voto": "2026-05-24",
+   "wikipedia": "President – Nikos Christodoulides",
+   "wikipedia_partiti": "Democratic Party (minority)",
+   "wikipedia_elezioni": "24 May 2026 | May 2031 | 5 Feb 2023 | Feb 2028 | DIKO, DiPa, EDEK minority coalition",
+   "nonril": [
+    "DISY",
+    "AKEL",
+    "ELAM",
+    "DIKO",
+    "ALMA (Michaelides)",
+    "Amesi Dimokratia (Fidias)"
+   ]
+  },
+  "MT": {
+   "ultimo_voto": "2026-05-30",
+   "wikipedia": "President – Myriam Spiteri Debono | Prime Minister – Robert Abela",
+   "ultimo_sondaggio": "2026-11-25",
+   "wikipedia_partiti": "Labour Party",
+   "wikipedia_elezioni": "30 May 2026 | Jun 2031 | 27 Mar 2024 | Mar 2029 | Labour",
+   "sondaggi_extra": [
+    {
+     "d": "2026-11-25",
+     "i": "Sagalytics",
+     "url": "https://newsbook.com.mt/en/marmaras-first-post-election-survey-sees-labour-comfortably-ahead/",
+     "v": {
+      "Partit Laburista": 52.2,
+      "Partit Nazzjonalista": 44.1,
+      "Altri (ADPD, indipendenti)": 3.7
+     }
+    }
+   ]
+  },
+  "RO": {
+   "ultimo_voto": "2024-12-01",
+   "wikipedia": "President – Nicușor Dan | Prime Minister – Luca Niculescu",
+   "wiki": {
+    "p": "Next Romanian parliamentary election",
+    "sez": "^Opinion polls > Party polls$",
+    "col": {
+     "AUR": "AUR",
+     "PSD": "PSD",
+     "PNL": "PNL",
+     "USR": "USR",
+     "UDMR": "UDMR",
+     "SOS": "SOS România",
+     "POT": "POT"
+    }
+   },
+   "ultimo_sondaggio": "2026-12-17",
+   "wikipedia_partiti": "PNL, USR, UDMR/RMDSZ, Ethnic minority parties",
+   "wikipedia_elezioni": "1 Dec 2024 | 30 Nov 2028 | 4 May 2025 | May 2030 | PSD, PNL, USR, UDMR coalition"
+  },
+  "BG": {
+   "ultimo_voto": "2026-04-19",
+   "wikipedia": "President – Iliana Iotova | Prime Minister – Rumen Radev",
+   "wiki": {
+    "p": "Next Bulgarian parliamentary election",
+    "sez": "Poll results",
+    "col": {
+     "PB": "Bulgaria Progressista (Radev)",
+     "GERB–SDS": "GERB–SDS",
+     "PP": "PP–DB",
+     "DB": "PP–DB",
+     "DPS": "DPS (Peevski)",
+     "Vaz.": "Vazrazhdane",
+     "BSP": "BSP"
+    },
+    "somme": {
+     "PP–DB": {
+      "t": "nei sondaggi divisi: {}",
+      "col": {
+       "PP": "PP",
+       "DB": "DB"
+      }
+     }
+    }
+   },
+   "ultimo_sondaggio": "2026-12-20",
+   "wikipedia_partiti": "Progressive Bulgaria",
+   "wikipedia_elezioni": "19 Apr 2026 | 30 Jun 2030 | 25 Oct 2026 | Oct 2031 | Progressive Bulgaria",
+   "ignora": [
+    "MECh",
+    "Veli."
+   ]
+  }
+ },
+ "fonti": {
+  "tf_redditi": "d767fb94026ec1ad",
+  "tf_societa": "e6c9897e550dc350",
+  "tf_iva": "dbdfb5db8ddad835",
+  "etk_pensioni": "f520d3918e1dc475"
+ },
+ "agenda": [
+  {
+   "d": "2027-01-01",
+   "t": "Svizzera: Ignazio Cassis presidente della Confederazione, Chiesa subentra a Parmelin nel Consiglio federale. Aggiornare CH (hos, ruling, gov, next)."
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Italia: età pensionabile 67 anni e 1 mese. In economia.json IT.l.ret togliere il valore del 2026 come principale."
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Salari minimi: verificare quando Eurostat pubblica il 1° semestre 2027."
+  },
+  {
+   "d": "2027-01-12",
+   "t": "Spagna: investitura di Feijóo (11-12 gennaio). Se approvata aggiornare ES (hog, ruling, gov, status, next, desc)."
+  },
+  {
+   "d": "2027-01-17",
+   "t": "Germania: congresso SPD (16-17 gennaio), possibili effetti sulla coalizione."
+  },
+  {
+   "d": "2027-02-15",
+   "t": "Tax Foundation: tabelle delle aliquote 2027."
+  },
+  {
+   "d": "2027-03-07",
+   "t": "Estonia: elezioni del Riigikogu."
+  },
+  {
+   "d": "2027-03-17",
+   "t": "Paesi Bassi: elezioni provinciali."
+  },
+  {
+   "d": "2027-04-11",
+   "t": "Francia: primo turno delle presidenziali (secondo turno il 25 aprile)."
+  },
+  {
+   "d": "2027-04-15",
+   "t": "Grecia: elezioni previste in primavera, controllare la data."
+  },
+  {
+   "d": "2027-04-18",
+   "t": "Finlandia: elezioni dell'Eduskunta."
+  },
+  {
+   "d": "2027-04-25",
+   "t": "Francia: secondo turno delle presidenziali."
+  },
+  {
+   "d": "2027-07-10",
+   "t": "NATO: nuove stime della spesa per la difesa (s.def) per tutti i paesi."
+  },
+  {
+   "d": "2027-09-25",
+   "t": "Slovacchia: elezioni entro questa data."
+  },
+  {
+   "d": "2027-10-24",
+   "t": "Svizzera: elezioni federali."
+  },
+  {
+   "d": "2027-11-11",
+   "t": "Polonia: elezioni del Sejm entro questa data."
+  },
+  {
+   "d": "2027-12-22",
+   "t": "Italia: elezioni politiche entro questa data."
+  }
+ ],
+ "ultimo_giro": "2026-12-27T11:02",
+ "prove": [
+  {
+   "k": "IT",
+   "f": "ha superato la Lega",
+   "ordine": [
+    "Futuro Nazionale (Vannacci)",
+    "Lega"
+   ]
+  },
+  {
+   "k": "IT",
+   "f": "sopra il 6%",
+   "piu": [
+    "Futuro Nazionale (Vannacci)"
+   ],
+   "tra": [
+    6,
+    6.95
+   ]
+  },
+  {
+   "k": "IT",
+   "f": "Supermedia YouTrend/Agi del 17 dicembre 2026",
+   "scade": "2027-02-15"
+  },
+  {
+   "k": "FR",
+   "f": "Harris Interactive, 15–17 dic 2026",
+   "scade": "2027-02-15"
+  },
+  {
+   "k": "DE",
+   "f": "primo partito nei sondaggi",
+   "primo": "AfD"
+  },
+  {
+   "k": "DE",
+   "f": "circa 8 punti sull'Unione",
+   "piu": [
+    "AfD"
+   ],
+   "meno": [
+    "CDU/CSU"
+   ],
+   "tra": [
+    7,
+    9
+   ]
+  },
+  {
+   "k": "PT",
+   "f": "con il PS davanti",
+   "primo": "Partido Socialista"
+  },
+  {
+   "k": "PT",
+   "f": "racchiusi in circa 3 punti",
+   "piu": [
+    "Partido Socialista"
+   ],
+   "meno": [
+    "AD (PSD/CDS)"
+   ],
+   "tra": [
+    2.5,
+    3.5
+   ]
+  },
+  {
+   "k": "UK",
+   "f": "Reform UK è scesa al terzo posto",
+   "ordine": [
+    "Labour",
+    "Conservative",
+    "Reform UK"
+   ],
+   "primo": "Labour"
+  },
+  {
+   "k": "UK",
+   "f": "circa 8 punti sui Conservatori",
+   "piu": [
+    "Labour"
+   ],
+   "meno": [
+    "Conservative"
+   ],
+   "tra": [
+    7,
+    9
+   ]
+  },
+  {
+   "k": "IE",
+   "f": "prima forza nei sondaggi",
+   "primo": "Sinn Féin"
+  },
+  {
+   "k": "IE",
+   "f": "Social Democrats (11%)",
+   "piu": [
+    "Social Democrats"
+   ],
+   "tra": [
+    10.5,
+    11.5
+   ]
+  },
+  {
+   "k": "IE",
+   "f": "Aontú (8%)",
+   "piu": [
+    "Aontú"
+   ],
+   "tra": [
+    7.5,
+    8.5
+   ]
+  },
+  {
+   "k": "NL",
+   "f": "scesi insieme sotto il 28%",
+   "piu": [
+    "D66",
+    "CDA",
+    "VVD"
+   ],
+   "tra": [
+    26,
+    27.95
+   ]
+  },
+  {
+   "k": "NL",
+   "f": "davanti a PVV e JA21",
+   "primo": "PRO (GroenLinks–PvdA)",
+   "ordine": [
+    "PRO (GroenLinks–PvdA)",
+    "PVV",
+    "JA21"
+   ]
+  },
+  {
+   "k": "AT",
+   "f": "guida i sondaggi con quasi 20 punti",
+   "primo": "FPÖ",
+   "piu": [
+    "FPÖ"
+   ],
+   "meno": [
+    "ÖVP"
+   ],
+   "tra": [
+    18.5,
+    20
+   ]
+  },
+  {
+   "k": "NO",
+   "f": "primo nei sondaggi con quasi il 33%",
+   "primo": "Fremskrittspartiet",
+   "piu": [
+    "Fremskrittspartiet"
+   ],
+   "tra": [
+    32.4,
+    33
+   ]
+  },
+  {
+   "k": "SE",
+   "f": "sotto la soglia del 4%",
+   "piu": [
+    "Centerpartiet"
+   ],
+   "tra": [
+    null,
+    3.95
+   ]
+  },
+  {
+   "k": "SE",
+   "f": "sotto la soglia del 4%",
+   "piu": [
+    "Liberalerna"
+   ],
+   "tra": [
+    null,
+    3.95
+   ]
+  },
+  {
+   "k": "FI",
+   "f": "recuperato fino al 16%",
+   "ordine": [
+    "Perussuomalaiset",
+    "Kokoomus"
+   ],
+   "piu": [
+    "Perussuomalaiset"
+   ],
+   "tra": [
+    15.5,
+    16.5
+   ]
+  },
+  {
+   "k": "EE",
+   "f": "crollato nei sondaggi",
+   "piu": [
+    "Reformierakond"
+   ],
+   "tra": [
+    null,
+    20
+   ]
+  },
+  {
+   "k": "EE",
+   "f": "primo posto con il 26%",
+   "primo": "Keskerakond",
+   "ordine": [
+    "Keskerakond",
+    "Sotsiaaldemokraatlik Erakond",
+    "Isamaa"
+   ]
+  },
+  {
+   "k": "EE",
+   "f": "primo posto con il 26%",
+   "piu": [
+    "Keskerakond"
+   ],
+   "tra": [
+    25.5,
+    26.5
+   ]
+  },
+  {
+   "k": "LT",
+   "f": "TS–LKD sono davanti alla LSDP",
+   "ordine": [
+    "TS–LKD (Unione della Patria)",
+    "LSDP"
+   ]
+  },
+  {
+   "k": "LT",
+   "f": "scesa intorno al 14%",
+   "piu": [
+    "LSDP"
+   ],
+   "tra": [
+    13,
+    15
+   ]
+  },
+  {
+   "k": "PL",
+   "f": "insieme superano il 20%",
+   "piu": [
+    "Konfederacja WiN",
+    "Konfederacja Korony Polskiej (Braun)"
+   ],
+   "tra": [
+    20,
+    25
+   ]
+  },
+  {
+   "k": "CZ",
+   "f": "STAN è salito al 20%",
+   "piu": [
+    "STAN (Sindaci e indipendenti)"
+   ],
+   "tra": [
+    19.5,
+    20.5
+   ]
+  },
+  {
+   "k": "CZ",
+   "f": "prima forza di opposizione",
+   "ordine": [
+    "ANO",
+    "STAN (Sindaci e indipendenti)",
+    "SPOLU (ODS, KDU-ČSL, TOP 09)"
+   ]
+  },
+  {
+   "k": "HU",
+   "f": "Tisza è oltre il 65%",
+   "primo": "Tisza",
+   "piu": [
+    "Tisza"
+   ],
+   "tra": [
+    65,
+    67
+   ]
+  },
+  {
+   "k": "HU",
+   "f": "Fidesz è sceso intorno al 22%",
+   "piu": [
+    "Fidesz–KDNP"
+   ],
+   "tra": [
+    21,
+    23
+   ]
+  },
+  {
+   "k": "HR",
+   "f": "crescono Možemo! e Most",
+   "piu": [
+    "Možemo!"
+   ],
+   "tra": [
+    9.2,
+    null
+   ]
+  },
+  {
+   "k": "HR",
+   "f": "crescono Možemo! e Most",
+   "piu": [
+    "Most"
+   ],
+   "tra": [
+    8.1,
+    null
+   ]
+  },
+  {
+   "k": "HR",
+   "f": "sotto la soglia del 5%",
+   "piu": [
+    "Domovinski pokret"
+   ],
+   "tra": [
+    null,
+    4.95
+   ]
+  },
+  {
+   "k": "GR",
+   "f": "sceso sotto il 30%",
+   "piu": [
+    "Nea Dimokratia"
+   ],
+   "tra": [
+    25,
+    30
+   ]
+  },
+  {
+   "k": "GR",
+   "f": "ora secondo nei sondaggi",
+   "ordine": [
+    "Nea Dimokratia",
+    "ELAS (partito di Tsipras)",
+    "PASOK"
+   ]
+  },
+  {
+   "k": "GR",
+   "f": "SYRIZA è crollato",
+   "piu": [
+    "SYRIZA"
+   ],
+   "tra": [
+    null,
+    6
+   ]
+  },
+  {
+   "k": "RO",
+   "f": "primo nei sondaggi con circa il 35%",
+   "primo": "AUR",
+   "piu": [
+    "AUR"
+   ],
+   "tra": [
+    34,
+    36
+   ]
+  },
+  {
+   "k": "BE",
+   "f": "primo nelle Fiandre con il 30%",
+   "reg": "Fiandre",
+   "primo": "Vlaams Belang",
+   "piu": [
+    "Vlaams Belang"
+   ],
+   "tra": [
+    29.5,
+    30.5
+   ]
+  },
+  {
+   "k": "BE",
+   "f": "il PS in Vallonia",
+   "reg": "Vallonia",
+   "primo": "PS"
+  }
+ ]
+}

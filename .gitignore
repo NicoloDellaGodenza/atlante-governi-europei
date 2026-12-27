@@ -1,0 +1,4 @@
+node_modules/
+__pycache__/
+rapporto.md
+.DS_Store
