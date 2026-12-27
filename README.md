@@ -86,6 +86,10 @@ Poi si apre `http://localhost:8000`.
 - Le stime NATO sulla spesa per la difesa non sono state ricontrollate alla fonte.
 - I confronti regionali usano i prezzi medi nazionali, perché parità di potere d'acquisto regionali non esistono.
 
+## Licenza
+
+Il codice è distribuito con [licenza MIT](LICENSE): si può usare e modificare, anche a fini commerciali, conservando la nota di copyright. La licenza non copre dati, confini e caratteri, che seguono le condizioni delle rispettive fonti: vedi [FONTI.md](FONTI.md).
+
 ## Come è stato realizzato
 
 Il progetto è ideato e diretto da [NicoloDellaGodenza](https://github.com/NicoloDellaGodenza): domande, criteri sulle fonti, regole di verifica e scelte di contenuto. Il codice è stato scritto con Claude, il modello di IA di Anthropic.

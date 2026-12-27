@@ -56,6 +56,10 @@ python3 prove/indipendente/consiglio.py        # recomputation of the power indi
 - NATO defence spending estimates have not been rechecked at the source.
 - Regional comparisons use national average prices, because regional purchasing power parities do not exist.
 
+## Licence
+
+The code is released under the [MIT Licence](LICENSE): you may use and modify it, also commercially, as long as you keep the copyright notice. The licence does not cover data, boundaries and fonts, which follow the terms of their sources: see [FONTI.md](FONTI.md) (in Italian).
+
 ## How it was made
 
 Conceived and directed by [NicoloDellaGodenza](https://github.com/NicoloDellaGodenza): questions, criteria for sources, verification rules and content choices. The code was written with Claude, Anthropic's AI model.

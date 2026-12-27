@@ -20,6 +20,10 @@ Condizioni controllate il 27 dicembre 2026. Chi riusa i dati deve rispettare que
 - **Uso commerciale.** I confini regionali e le aliquote fiscali non lo permettono senza un accordo con EuroGeographics e Tax Foundation.
 - **Elaborazioni.** Indici, quote, medie, correlazioni e simulazioni sono calcoli di questo progetto. Le fonti non ne rispondono.
 
+## Codice
+
+La [licenza MIT](LICENSE) vale solo per il codice: `index.html`, `aggiorna/aggiorna.py` e gli script in `prove/`. Restano alle condizioni della tabella i dati in `dati/`, `prove/dati`, `prove/grezzi`, `prove/attesi` e `aggiorna/stato.json`, e quelli visibili nelle immagini.
+
 ## Caratteri
 
 Archivo, Public Sans e IBM Plex Mono sono distribuiti con la SIL Open Font License 1.1. I testi delle licenze sono in `font/`.

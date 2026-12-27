@@ -1,6 +1,7 @@
 {
   "name": "atlante-governi-europei",
   "private": true,
+  "license": "MIT",
   "description": "Prove nel browser dell'Atlante dei Governi Europei",
   "scripts": {
     "test": "node prove/browser/esegui.js"
