@@ -1,0 +1,11 @@
+{
+  "name": "atlante-governi-europei",
+  "private": true,
+  "description": "Prove nel browser dell'Atlante dei Governi Europei",
+  "scripts": {
+    "test": "node prove/browser/esegui.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

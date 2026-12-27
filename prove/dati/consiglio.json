@@ -1,0 +1,23 @@
+{
+"pesi":[
+{"anno":2026,"dal":"2026-01-01","src":"decisione (UE, Euratom) 2025/2427","p":{"DE":83502300,"FR":68635943,"IT":59635202,"ES":49093546,"PL":37475594,"RO":19036031,"NL":18191086,"BE":11900123,"CZ":10921096,"PT":10749635,"SE":10583000,"GR":10409547,"HU":9539502,"AT":9180000,"BG":6437360,"DK":5985790,"FI":5626971,"SK":5456246,"IE":5440278,"HR":3874350,"LT":2890664,"SI":2130850,"LV":1860565,"EE":1369995,"CY":982966,"LU":680084,"MT":574250}},
+{"anno":2027,"dal":"2027-01-01","src":"decisione (UE, Euratom) 2026/2607","p":{"DE":83415684,"FR":69112309,"IT":59762989,"ES":49596376,"PL":37289701,"RO":19041322,"NL":18277969,"BE":11955308,"PT":11424031,"CZ":10931023,"SE":10586000,"GR":10366586,"HU":9488428,"AT":9197500,"BG":6423207,"DK":6016030,"FI":5632881,"IE":5511056,"SK":5441257,"HR":3876002,"LT":2887592,"SI":2135107,"LV":1845096,"EE":1360745,"CY":997361,"LU":689189,"MT":588254}}
+],
+"chi":[
+{"id":"tutti","n":"Tutti i 27 governi","fuori":[],"x":""},
+{"id":"euro","n":"Solo area euro (21)","fuori":["CZ","DK","HU","PL","RO","SE"],"x":"Decisioni riservate ai paesi dell'euro: le soglie si calcolano solo su di loro."},
+{"id":"dk","n":"Senza la Danimarca (26)","fuori":["DK"],"x":"Giustizia e affari interni: la Danimarca non partecipa al voto."},
+{"id":"dkie","n":"Senza Danimarca e Irlanda (25)","fuori":["DK","IE"],"x":"Giustizia e affari interni: la Danimarca non partecipa, l'Irlanda decide caso per caso. Qui restano fuori entrambe."}
+],
+"gruppi":[
+{"id":"fond","n":"Sei paesi fondatori","p":["BE","DE","FR","IT","LU","NL"]},
+{"id":"nord","n":"Nordici e baltici","p":["DK","EE","FI","LT","LV","SE"]},
+{"id":"med","n":"Mediterranei (MED9)","p":["CY","ES","FR","GR","HR","IT","MT","PT","SI"]},
+{"id":"v4","n":"Gruppo di Visegrád","p":["CZ","HU","PL","SK"]}
+],
+"voti":[
+{"id":"mercosur","n":"Accordo UE-Mercosur","d":"2026-01-09","no":["AT","FR","HU","IE","PL"],"ast":["BE"],"allora":68.56,"x":"Il Consiglio approvò l'accordo commerciale. L'Italia, che a dicembre aveva frenato, votò a favore e fu determinante."},
+{"id":"clima","n":"Obiettivo climatico 2040","d":"2025-11-05","no":["CZ","HU","PL","SK"],"ast":["BE","BG"],"allora":81.86,"x":"I ministri concordarono la posizione sul taglio delle emissioni del 90% entro il 2040."},
+{"id":"natura","n":"Ripristino della natura","d":"2024-06-17","no":["FI","HU","IT","NL","PL","SE"],"ast":["BE"],"allora":66.07,"x":"Il regolamento passò per il sì dell'Austria, arrivato all'ultimo. Senza, la quota si sarebbe fermata al 64,05%."}
+]
+}
