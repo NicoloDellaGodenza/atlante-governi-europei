@@ -644,7 +644,11 @@
      "RES": "Resni.ca"
     }
    },
-   "ultimo_sondaggio": "2026-12-14",
+   "ignora": [
+    "PIR",
+    "SNS"
+   ],
+   "ultimo_sondaggio": "2026-12-22",
    "wikipedia_partiti": "Slovenian Democratic Party, New Slovenia, Democrats",
    "wikipedia_elezioni": "22 Mar 2026 | 22 Mar 2030 | 23 Oct 2022 | Oct 2027 | GS, SD, Levica coalition"
   },
@@ -860,7 +864,7 @@
    "t": "Italia: elezioni politiche entro questa data."
   }
  ],
- "ultimo_giro": "2026-12-27T13:57",
+ "ultimo_giro": "2026-12-28T04:53",
  "prove": [
   {
    "k": "IT",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27",
+ "aggiornato": "2026-12-28",
  "periodi": {
   "fisco": "2025",
   "cuneo": "2025",
@@ -61,6 +61,10 @@
  },
  "novita": [
   {
+   "d": "2026-12-28",
+   "t": "Aggiornati: sondaggi in un paese."
+  },
+  {
    "d": "2026-12-27",
    "t": "Aggiornati: sondaggi in un paese."
   },
@@ -95,10 +99,6 @@
   {
    "d": "2026-12-25",
    "t": "Età pensionabili ricontrollate su ETK e INPS: corretti Austria, Bulgaria, Cechia, Croazia, Finlandia, Romania e Slovacchia. In Italia dal 1° gennaio 2027 servono 67 anni e 1 mese."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Aliquote allineate a Tax Foundation 2026: redditi in Finlandia, Croazia, Norvegia, Polonia e Svizzera; società in Germania e Islanda."
   }
  ]
 }
